@@ -40,6 +40,9 @@ body.menu-open #menu li:nth-child(4) span{transition-delay:.18s}
   #menu{grid-template-columns:1fr;grid-template-rows:auto auto auto;align-content:start;padding-top:110px}
   #menu ul{grid-row:auto}
   .hdr{padding:14px 16px}
-  .pill{height:42px;padding:0 16px}
-  #menuBtn{min-width:104px}
+  .pill{height:40px;padding:0 15px;font-size:12px}
+  #menuBtn{min-width:96px;gap:8px;padding:0 14px}
+  .logo{font-size:19px;gap:7px}
+  .logo svg{width:24px;height:24px}
 }
+@media (max-width:400px){.hdr-r{gap:6px}.logo b{font-size:17px}.pill.dark{padding:0 12px}}
