@@ -1,0 +1,62 @@
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:140px var(--pad) 36px}
+.hero-t{font-size:clamp(26px,3.7vw,60px);line-height:1.04;letter-spacing:-.035em;font-weight:400;max-width:15.5em;opacity:0;transform:translateY(30px);transition:opacity 1.2s var(--ease) .3s,transform 1.4s var(--ease) .3s}
+body:not(.is-loading) .hero-t{opacity:1;transform:none}
+.hint{display:flex;align-items:center;gap:14px}
+.hint .line{width:60px;height:1px;background:#000;transform-origin:left;animation:ln 2.2s var(--ease) infinite}
+@keyframes ln{0%{transform:scaleX(0)}50%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+
+.about{padding:22vh 0 18vh}
+.about .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end}
+.about-r{display:flex;flex-direction:column;gap:34px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+
+.work{padding:10vh 0 14vh;position:relative}
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:8vh}
+.work-head p{max-width:22em;color:var(--mute)}
+.plist{border-top:1px solid rgba(0,0,0,.14);margin-bottom:60px}
+.prow{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:24px;padding:clamp(20px,3.2vw,44px) var(--pad);border-bottom:1px solid rgba(0,0,0,.14);position:relative;cursor:pointer;transition:background .4s,padding .6s var(--ease)}
+.prow:hover{background:rgba(228,230,239,.55);padding-left:calc(var(--pad) + 20px)}
+.prow .no{font-family:var(--m);font-size:12px;color:var(--mute)}
+.prow .tt{font-size:clamp(34px,6.4vw,104px);letter-spacing:-.05em;line-height:1;font-weight:500;display:flex;flex-wrap:wrap}
+.prow .tags{font-family:var(--m);font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);text-align:right;max-width:240px;line-height:1.5}
+.ch{display:inline-block;overflow:hidden;height:1em;line-height:1;vertical-align:top}
+.ch>span{display:block;transition:transform .7s var(--ease)}
+.ch>span::after{content:attr(data-c);display:block}
+.prow:hover .ch>span{transform:translateY(-50%)}
+.sp-ch{display:inline-block;width:.28em}
+.see-all{margin-top:10px}
+.peek{position:fixed;left:0;top:0;z-index:40;width:clamp(220px,24vw,380px);aspect-ratio:4/3;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;transform:translate3d(0,0,0) scale(.6);transition:opacity .35s,scale .5s var(--ease);box-shadow:0 30px 60px rgba(20,24,40,.25)}
+.peek.on{opacity:1}
+.peek img{width:100%;height:100%;object-fit:cover;display:block}
+
+.approach{padding:14vh 0 16vh}
+.approach .h-xl{max-width:11em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:9vh 0 0 auto;max-width:900px;font-size:clamp(16px,1.4vw,21px);line-height:1.4}
+.cols p{color:#222}
+
+.step{min-height:170vh;position:relative}
+.big-words{position:sticky;top:0;height:100svh;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;text-align:center;padding:0 var(--pad);font-size:clamp(40px,8.2vw,140px);letter-spacing:-.05em;line-height:1;font-weight:500;gap:0 .26em}
+.big-words .w{display:inline-block;opacity:.12;transition:opacity .35s}
+.big-words .w.on{opacity:1}
+
+.contact{min-height:100svh;padding:20vh 0 12vh;display:flex;align-items:center}
+.kicker{margin-bottom:3vh;opacity:.7}
+.giant{font-size:clamp(54px,12.5vw,230px);letter-spacing:-.06em;line-height:.88;font-weight:500;margin-bottom:7vh}
+.giant span{display:inline-block;transition:transform .5s var(--ease)}
+.giant span:hover{transform:translateY(-.08em)}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.pill.alt{background:#fff;color:#000}
+
+.reel{position:fixed;inset:0;z-index:80;background:#06070c;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .6s}
+.reel.on{opacity:1;visibility:visible}
+.reel canvas{width:100%;height:100%}
+.reel .pill{position:absolute;top:22px;right:var(--pad)}
+
+@media (max-width:860px){
+  .about .wrap,.cols{grid-template-columns:1fr}
+  .work-head{flex-direction:column;align-items:flex-start}
+  .prow{grid-template-columns:1fr;gap:10px}
+  .prow .tags{text-align:left;max-width:none}
+  .peek{display:none}
+  .about{padding:16vh 0 12vh}
+}
