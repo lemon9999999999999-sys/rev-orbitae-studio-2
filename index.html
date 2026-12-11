@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orbitae — Award-winning 3D &amp; Interactive Web Studio</title>
+<meta name="description" content="Orbitae is a 3D and interactive web studio creating immersive digital experiences for ambitious brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/footer.css">
+</head>
+<body class="is-loading">
+<div id="loader"><div class="ld-count"><span id="ldNum">0</span><i>%</i></div><p class="mono">refining something...</p></div>
+<canvas id="gl"></canvas>
+
+<header class="hdr">
+  <a href="#hero" class="logo" aria-label="Orbitae home"><svg viewBox="0 0 40 40" width="30" height="30"><circle cx="20" cy="20" r="6" fill="currentColor"/><ellipse cx="20" cy="20" rx="17" ry="7" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(-28 20 20)"/></svg><b>orbitae</b></a>
+  <div class="hdr-r">
+    <a class="pill dark" href="#contact">Let's talk</a>
+    <button class="pill light" id="menuBtn" aria-expanded="false"><span class="lbl"><i>Menu</i><i>Close</i></span><span class="bars"><u></u><u></u></span></button>
+  </div>
+</header>
+
+<nav id="menu" aria-hidden="true">
+  <ul>
+    <li><a href="#hero"><span>Home</span></a></li>
+    <li><a href="#about"><span>About us</span></a></li>
+    <li><a href="#work"><span>Projects</span></a></li>
+    <li><a href="#contact"><span>Contact</span></a></li>
+  </ul>
+  <form class="news" id="newsMenu"><h3>Subscribe to our newsletter</h3><label><input type="email" placeholder="Your email" required><button>→</button></label></form>
+  <a class="labs mono" href="#">Labs ↗</a>
+</nav>
+
+<main>
+<section id="hero" class="hero">
+  <h1 class="hero-t">We create 3D visual storytelling and interactive web experiences that help brands stand out</h1>
+  <div class="hint mono"><span class="line"></span>scroll to explore</div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2 class="h-xl reveal">Bold Ideas, <br>Brought to Life</h2>
+    <div class="about-r">
+      <p class="lead reveal">We combine design, motion, 3D and development to create digital experiences that feel visually striking and technically seamless. From campaign launches to immersive brand worlds, we build work that captures attention and invites interaction.</p>
+      <div class="btns reveal"><a class="pill dark big" href="#approach">Our Approach</a><button class="pill light big" id="reelBtn">▶ Play Reel</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="wrap">
+    <div class="work-head"><h2 class="h-l reveal">Featured Work</h2><p class="reveal">A selection of immersive digital experiences created for ambitious brands and forward-thinking teams.</p></div>
+  </div>
+  <ul id="projects" class="plist"></ul>
+  <div class="wrap"><a class="pill light big see-all" href="#contact">See all projects</a></div>
+  <div id="peek" class="peek" aria-hidden="true"><img alt=""></div>
+</section>
+
+<section id="approach" class="approach">
+  <div class="wrap">
+    <h2 class="h-xl reveal">Where Creative Ideas Become Immersive Experiences</h2>
+    <div class="cols">
+      <p class="reveal">We do not chase trends or produce work that looks like everyone else. We focus on creating visually distinctive digital experiences that reflect your brand and make people remember what they saw.</p>
+      <p class="reveal">Our process blends creative direction, 3D craft and interactive development to build tailored digital journeys that feel original, polished and built for impact.</p>
+    </div>
+  </div>
+</section>
+
+<section class="step"><p class="big-words" id="bigWords">Step into a new world and let your imagination run wild</p></section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="mono kicker">Is Your Big Idea Ready to Go Wild?</p>
+    <h2 class="giant" id="lets">Let's work together!</h2>
+    <div class="cta-row"><a class="pill light big" href="mailto:hello@orbitae.studio">hello@orbitae.studio</a><a class="pill dark big alt" href="mailto:business@orbitae.studio">New business</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <address><span class="mono">Studio</span>Suite 12, Harbour Lane<br>Lisbon, 1200-001<br>Portugal</address>
+    <div><span class="mono">Social</span><a href="#">Twitter / X</a><a href="#">Instagram</a><a href="#">Linkedin</a></div>
+    <div><span class="mono">General enquiries</span><a href="mailto:hello@orbitae.studio">hello@orbitae.studio</a><span class="mono sp">New business</span><a href="mailto:business@orbitae.studio">business@orbitae.studio</a></div>
+    <form class="news" id="newsFt"><h3>Subscribe to our newsletter</h3><label><input type="email" placeholder="Your email" required><button>→</button></label></form>
+  </div>
+  <div class="wrap ftr-b mono"><span>©2026 ORBITAE Creative Studio</span><span>R&amp;D: labs.orbitae.studio</span><span>Built by Orbitae with ❤️</span></div>
+</footer>
+
+<div id="reel" class="reel" aria-hidden="true"><button id="reelX" class="pill light">Close</button><canvas id="reelCv"></canvas></div>
+<div id="toast" class="toast mono"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
